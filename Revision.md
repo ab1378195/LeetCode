@@ -21,3 +21,5 @@
 1606
 ## Tree
 3420
+## Disjoint Set Union
+2076
