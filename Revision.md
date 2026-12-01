@@ -1,5 +1,6 @@
 ## Dynamic Programming
 [3524](./Dynamic%20Programming/Push%20DP/3524.py)
+[2552](./Data%20Structure/Enumeration/Enumearte%20Middle/2552.py)
 3665
 ## SegmentTree
 [3525](./Data%20Structure/Segment%20Tree/3525.py) (pre-question: 3524)
@@ -16,3 +17,5 @@
 ## Enumeration
 [3480](./Data%20Structure/Enumeration/Enumerate%20Right%20Maintain%20Left/3480.py)
 [3713] After finishing 3714
+## KMP
+[3455](./Data%20Structure/Enumeration/Enumearte%20Middle/3455.py)
